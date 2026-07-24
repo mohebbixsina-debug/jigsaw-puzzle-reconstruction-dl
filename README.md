@@ -1,8 +1,8 @@
 # Jigsaw Puzzle Reconstruction with Deep Learning
 
-This project reconstructs a 96x96 RGB image from 9 shuffled and eroded image patches. It was built as a deep learning experiment around visual reasoning: the model has to infer patch placement and fill missing borders without being given true patch-position labels.
+Reconstructs a 96×96 RGB image from 9 shuffled, border-eroded patches — a visual-reasoning task where the model must infer patch placement and fill missing borders with no patch-position labels.
 
-The notebook uses the STL-10 unlabeled image set, generates puzzle-style inputs on the fly, compares against a simple baseline, and evaluates a TensorFlow/Keras model that combines shared CNN patch encoding, contextual reasoning, Sinkhorn-style assignment, and a refinement network.
+A TensorFlow/Keras notebook on the STL-10 image set: it generates the puzzle inputs on the fly, compares against a simple baseline, and combines CNN patch encoding, contextual reasoning, Sinkhorn-style assignment, and a refinement network.
 
 ## Highlights
 
