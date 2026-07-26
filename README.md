@@ -92,6 +92,3 @@ In this mode, it downloads pretrained weights with `gdown` and runs evaluation. 
 - STL-10 dataset
 - gdown for checkpoint download
 
-## Notes
-
-The pretrained weights are downloaded at runtime instead of being committed to the repository, keeping the GitHub repo lightweight. Generated datasets, model checkpoints, and local virtual environments are ignored by Git.
